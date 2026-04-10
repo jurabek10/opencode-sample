@@ -1,0 +1,60 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "autoupdate": true,
+  "permission": {
+    "edit": "allow",
+    "bash": {
+      "*": "allow"
+    },
+    "webfetch": "allow",
+    "skill": {
+      "*": "allow"
+    }
+  },
+  "agent": {
+    "build": {
+      "permission": {
+        "edit": "allow",
+        "bash": {
+          "*": "allow"
+        },
+        "webfetch": "allow"
+      }
+    },
+    "implementer": {
+      "permission": {
+        "edit": "allow",
+        "bash": {
+          "*": "allow"
+        },
+        "webfetch": "allow"
+      }
+    },
+    "general": {
+      "permission": {
+        "edit": "allow",
+        "bash": {
+          "*": "allow"
+        },
+        "webfetch": "allow"
+      }
+    },
+    "orchestrator": {
+      "permission": {
+        "edit": "allow",
+        "bash": {
+          "*": "allow"
+        },
+        "webfetch": "allow",
+        "task": {
+          "*": "deny",
+          "planner": "allow",
+          "implementer": "allow",
+          "reviewer": "allow",
+          "general": "allow",
+          "explore": "allow"
+        }
+      }
+    }
+  }
+}
