@@ -51,9 +51,37 @@
           "planner": "allow",
           "implementer": "allow",
           "reviewer": "allow",
+          "tester": "allow",
           "general": "allow",
           "explore": "allow"
         }
+      }
+    },
+    "planner": {
+      "permission": {
+        "edit": "deny",
+        "bash": {
+          "*": "deny"
+        },
+        "webfetch": "deny"
+      }
+    },
+    "reviewer": {
+      "permission": {
+        "edit": "deny",
+        "bash": {
+          "*": "deny"
+        },
+        "webfetch": "deny"
+      }
+    },
+    "tester": {
+      "permission": {
+        "edit": "allow",
+        "bash": {
+          "*": "allow"
+        },
+        "webfetch": "deny"
       }
     }
   }
