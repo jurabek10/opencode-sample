@@ -11,9 +11,19 @@
 - Treat NestJS + Next.js + PostgreSQL + Drizzle + Zod + Tailwind v4 in the spec as target architecture until code exists.
 
 ## OpenCode Workflow
+
+### Orchestration (recommended default)
+
+1. In the TUI, switch the **primary agent** to **orchestrator** (typically **Tab** until orchestrator is selected).
+2. **Full MVP in one orchestrated run:** type **`/full-mvp`** (optional: add constraints after a space, e.g. package manager). This walks phases 1–4 from `docs/spec.md` via Task delegation.
+3. For smaller goals, run **`/orchestrate <your goal>`** or type the goal in chat while orchestrator is active.
+3. The orchestrator uses the **Task** tool to call **planner** → **explore** (when needed) → **implementer** → **reviewer** (and **general** for heavy parallel work). You stay in one session; child sessions appear for subagent work—use session keys (**Down** into child, **Left/Right** between children, **Up** to parent) as in OpenCode’s agents docs.
+
+### Direct commands (when you want a single specialist)
+
 - `/plan`: planning only, no file edits.
 - `/bootstrap`: scaffold MVP phase 1 foundation from spec section 10 (auth/users/catalog base + initial relational schema).
-- `/implement <goal>`: implement a scoped slice from the spec.
+- `/implement <goal>`: implement a scoped slice from the spec (skips orchestrator; uses **implementer**).
 - `/review`: read-only review for spec alignment, security, and data integrity.
 
 ## Required Guardrails

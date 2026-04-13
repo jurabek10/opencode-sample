@@ -1,0 +1,2 @@
+CREATE UNIQUE INDEX "orders_cart_id_unique_idx" ON "orders" USING btree ("cart_id");--> statement-breakpoint
+CREATE UNIQUE INDEX "payments_order_succeeded_unique_idx" ON "payments" USING btree ("order_id") WHERE "payments"."status" = 'succeeded';
